@@ -1,0 +1,11 @@
+[Unit]
+Description=Libya Radio
+After=pipewire.service wireplumber.service network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/radio_web.py
+WorkingDirectory=%h
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
