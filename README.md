@@ -71,8 +71,6 @@ Every pin used is on the Pi header's outside (even-numbered) row.
 | Benghazi | 24 | 18 |
 | Sabha *(planned)* | 25 | 22 |
 
-> GPIO 14 and 15 are the serial pins. They work fine for LEDs as long as the serial console is off (the default). Zuwara may flicker briefly at boot.
-
 ![Wiring](hardware/wiring.png)
 
 ## Setup
