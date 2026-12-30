@@ -4,7 +4,7 @@ A desk radio that streams live Libyan radio stations, with a 3D-printed map of L
 
 ![Changing stations from my phone](hardware/demo.gif)
 
-▶️ [Full demo video with sound](hardware/demo.mp4)
+▶️ [Full demo video with sound](https://youtu.be/CSRY3sO2qlA)
 
 ## How it works
 
