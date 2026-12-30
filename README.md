@@ -61,15 +61,15 @@ To add a station, find it on radio.garden, open it, and copy the last part of th
 Each city: **Pi pin → resistor → LED long leg (+)**, and **LED short leg (–) → GND rail**.
 Every pin used is on the Pi header's outside (even-numbered) row.
 
-| City | GPIO | Physical pin | Wire |
-|---|---|---|---|
-| GND | — | 6 | ⚫ Black |
-| Zuwara | 14 | 8 | 🟠 Orange |
-| Tripoli | 15 | 10 | 🟤 Brown |
-| Bani Waled | 18 | 12 | 🔵 Blue |
-| Zliten | 23 | 16 | 🟡 Yellow |
-| Benghazi | 24 | 18 | ⚪ White |
-| Sabha *(planned)* | 25 | 22 | 🟢 Green |
+| City | GPIO | Physical pin |
+|---|---|---|
+| GND | — | 6 |
+| Zuwara | 14 | 8 |
+| Tripoli | 15 | 10 |
+| Bani Waled | 18 | 12 |
+| Zliten | 23 | 16 |
+| Benghazi | 24 | 18 |
+| Sabha *(planned)* | 25 | 22 |
 
 > GPIO 14 and 15 are the serial pins. They work fine for LEDs as long as the serial console is off (the default). Zuwara may flicker briefly at boot.
 
